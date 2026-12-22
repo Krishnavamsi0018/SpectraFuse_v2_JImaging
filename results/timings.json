@@ -1,0 +1,87 @@
+{
+ "logo:univfd:INS": {
+  "hours": 1.183,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:univfd:T2I": {
+  "hours": 1.228,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:efficientnet_b4:INS": {
+  "hours": 0.839,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:univfd:INP": {
+  "hours": 1.194,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:efficientnet_b4:T2I": {
+  "hours": 0.844,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:efficientnet_b4:INP": {
+  "hours": 0.85,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:sbi:INS": {
+  "hours": 1.339,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:sbi:T2I": {
+  "hours": 1.339,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:xception:INS": {
+  "hours": 0.817,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:sbi:INP": {
+  "hours": 1.328,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:xception:T2I": {
+  "hours": 0.778,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:xception:INP": {
+  "hours": 0.806,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:swin_t:INS": {
+  "hours": 1.011,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:swin_t:T2I": {
+  "hours": 1.039,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:swin_t:INP": {
+  "hours": 1.011,
+  "ok": true,
+  "gpu": ""
+ },
+ "p1:vit_b16": {
+  "hours": 1.972,
+  "ok": true,
+  "gpu": ""
+ },
+ "logo:spectrafuse:INS": {
+  "hours": 2.4,
+  "ok": true,
+  "gpu": ""
+ }
+}

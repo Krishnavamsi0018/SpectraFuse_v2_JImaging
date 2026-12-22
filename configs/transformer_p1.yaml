@@ -1,0 +1,22 @@
+# Transformer / foundation-model baselines under P1 (vit_b16, swin_t, univfd)
+# univfd trains only its linear head on frozen CLIP ViT-L/14 features (use lr 1e-3, 10 epochs).
+model: vit_b16
+train_manifest: /data/mgf/p1_train.csv      # DFF real + InsightFace (train split)
+val_manifest: /data/mgf/p1_train.csv        # same file, rows with split=val
+monitor_manifest: null
+out_dir: runs/p1
+img_size: 256
+reals_per_batch: 32
+epochs: 20
+warmup_epochs: 1
+lr_backbone: 5.0e-5
+lr_new: 5.0e-5
+weight_decay: 0.05
+grad_clip: 5.0
+label_smoothing: 0.05
+lam_aux: 0.0
+lam_con: 0.0
+tau: 0.1
+use_sbi: false
+use_sas: false
+workers: 8

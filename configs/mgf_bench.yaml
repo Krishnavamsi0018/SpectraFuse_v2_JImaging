@@ -1,0 +1,6 @@
+# Protocol P1 test registry (manifests written by tools/split_manifests.py)
+test_sets:
+  DFF:  /data/mgf/test_DFF.csv     # in-domain: DFF real + InsightFace (test split)
+  T2I:  /data/mgf/test_T2I.csv     # unseen: DFF real + Stable Diffusion text-to-image
+  INP:  /data/mgf/test_INP.csv     # unseen: DFF real + Stable Diffusion inpainting
+  WDF:  /data/mgf/test_WDF.csv     # unseen: WildDeepfake official test split

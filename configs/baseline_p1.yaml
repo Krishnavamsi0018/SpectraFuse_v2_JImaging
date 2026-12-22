@@ -1,0 +1,23 @@
+# Baseline CNNs (MesoInception-4, Xception, ResNet-50, EfficientNet-B4) under Protocol P1.
+# Same data, schedule and degradation augmentation as SpectraFuse, but no SBI/SAS pseudo-fakes and
+# no auxiliary/contrastive terms (i.e. each detector's standard supervised recipe).
+model: xception
+train_manifest: /data/mgf/p1_train.csv      # DFF real + InsightFace (train split)
+val_manifest: /data/mgf/p1_train.csv        # same file, rows with split=val
+monitor_manifest: null
+out_dir: runs/p1
+img_size: 256
+reals_per_batch: 32
+epochs: 20
+warmup_epochs: 1
+lr_backbone: 2.0e-4
+lr_new: 2.0e-4
+weight_decay: 1.0e-4
+grad_clip: 5.0
+label_smoothing: 0.05
+lam_aux: 0.0
+lam_con: 0.0
+tau: 0.1
+use_sbi: false
+use_sas: false
+workers: 8

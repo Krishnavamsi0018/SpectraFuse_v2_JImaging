@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.ipynb_checkpoints/
+/data/
+/runs_tmp/
+results_all.json

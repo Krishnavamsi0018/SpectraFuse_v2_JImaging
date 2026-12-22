@@ -1,0 +1,3 @@
+# Protocol P2: held-out generator T2I
+test_sets:
+  HELD: /data/mgf/logo_test_T2I.csv

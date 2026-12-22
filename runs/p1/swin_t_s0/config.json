@@ -1,0 +1,22 @@
+{
+  "model": "swin_t",
+  "train_manifest": "/tmp/mgf/p1_train.csv",
+  "val_manifest": "/tmp/mgf/p1_train.csv",
+  "monitor_manifest": null,
+  "out_dir": "/kaggle/working/runs_tmp/p1",
+  "img_size": 256,
+  "reals_per_batch": 32,
+  "epochs": 20,
+  "warmup_epochs": 1,
+  "lr_backbone": 5e-05,
+  "lr_new": 5e-05,
+  "weight_decay": 0.05,
+  "grad_clip": 5.0,
+  "label_smoothing": 0.05,
+  "lam_aux": 0.0,
+  "lam_con": 0.0,
+  "tau": 0.1,
+  "use_sbi": false,
+  "use_sas": false,
+  "workers": 3
+}

@@ -1,0 +1,98 @@
+{
+ "n_real": 500,
+ "n_fake": 500,
+ "results": {
+  "sfv2": [
+   {
+    "kind": "none",
+    "level": 0,
+    "auc": 0.995756,
+    "p_real": 0.12555477023124695,
+    "p_fake": 0.8515744805335999,
+    "frac_real_flagged": 0.008,
+    "frac_fake_flagged": 0.974
+   },
+   {
+    "kind": "resize",
+    "level": 0.6,
+    "auc": 0.9905679999999999,
+    "p_real": 0.2962937653064728,
+    "p_fake": 0.8531721830368042,
+    "frac_real_flagged": 0.058,
+    "frac_fake_flagged": 0.976
+   },
+   {
+    "kind": "resize",
+    "level": 0.55,
+    "auc": 0.988444,
+    "p_real": 0.3276786506175995,
+    "p_fake": 0.8517636656761169,
+    "frac_real_flagged": 0.076,
+    "frac_fake_flagged": 0.972
+   },
+   {
+    "kind": "resize",
+    "level": 0.5,
+    "auc": 0.985948,
+    "p_real": 0.3471740484237671,
+    "p_fake": 0.8489030599594116,
+    "frac_real_flagged": 0.11,
+    "frac_fake_flagged": 0.968
+   },
+   {
+    "kind": "resize",
+    "level": 0.45,
+    "auc": 0.98166,
+    "p_real": 0.4520099461078644,
+    "p_fake": 0.8555097579956055,
+    "frac_real_flagged": 0.328,
+    "frac_fake_flagged": 0.984
+   },
+   {
+    "kind": "resize",
+    "level": 0.4,
+    "auc": 0.9721960000000001,
+    "p_real": 0.5486755967140198,
+    "p_fake": 0.8613600134849548,
+    "frac_real_flagged": 0.662,
+    "frac_fake_flagged": 0.988
+   },
+   {
+    "kind": "resize",
+    "level": 0.35,
+    "auc": 0.9540879999999999,
+    "p_real": 0.6573724746704102,
+    "p_fake": 0.8696706295013428,
+    "frac_real_flagged": 0.942,
+    "frac_fake_flagged": 0.992
+   },
+   {
+    "kind": "blur",
+    "level": 2.0,
+    "auc": 0.945776,
+    "p_real": 0.552345871925354,
+    "p_fake": 0.8354049324989319,
+    "frac_real_flagged": 0.652,
+    "frac_fake_flagged": 0.982
+   },
+   {
+    "kind": "blur",
+    "level": 3.0,
+    "auc": 0.8305840000000001,
+    "p_real": 0.7237241268157959,
+    "p_fake": 0.8303539752960205,
+    "frac_real_flagged": 0.978,
+    "frac_fake_flagged": 1.0
+   },
+   {
+    "kind": "blur",
+    "level": 4.0,
+    "auc": 0.786988,
+    "p_real": 0.7580515146255493,
+    "p_fake": 0.8285294771194458,
+    "frac_real_flagged": 1.0,
+    "frac_fake_flagged": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "clip_layers": [
+  1,
+  3,
+  5,
+  7,
+  9,
+  11,
+  13,
+  15,
+  17,
+  19,
+  21,
+  23
+ ],
+ "expert_ckpt": null,
+ "aes": [
+  "movq",
+  "taef1"
+ ],
+ "views": 2,
+ "seed": 0,
+ "n_train": 167360,
+ "n_val": 4350,
+ "n_test_DFF": 4123,
+ "n_test_T2I": 4667,
+ "n_test_INP": 4260,
+ "n_test_WDF": 12896
+}

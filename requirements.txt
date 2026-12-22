@@ -1,0 +1,16 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+scipy
+scikit-learn
+pillow
+pyyaml
+matplotlib
+# preprocessing only
+opencv-python
+facexlib
+face-alignment
+open_clip_torch
+# optional: LDR pseudo-fakes and ImageNet Xception weights
+diffusers
+timm

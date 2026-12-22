@@ -1,0 +1,22 @@
+# SBI baseline (Shiohara & Yamasaki, 2022): EfficientNet-B4 trained on real faces + self-blended images only.
+model: efficientnet_b4
+train_manifest: /data/mgf/p1_train.csv      # DFF real + InsightFace (train split)
+val_manifest: /data/mgf/p1_train.csv        # same file, rows with split=val
+monitor_manifest: null
+out_dir: runs/p1
+img_size: 256
+reals_per_batch: 32
+epochs: 20
+warmup_epochs: 1
+lr_backbone: 2.0e-4
+lr_new: 2.0e-4
+weight_decay: 1.0e-4
+grad_clip: 5.0
+label_smoothing: 0.05
+lam_aux: 0.0
+lam_con: 0.0
+tau: 0.1
+use_sbi: true
+use_sas: false
+use_dataset_fakes: false
+workers: 8
